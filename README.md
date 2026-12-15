@@ -52,18 +52,6 @@ I mainly used the `Match`, `League`, `Country`, and `Team` tables for my analysi
 - SQL
 - Kaggle
 
-## Data Integrity
-
-Before analyzing the data, I reviewed the database and its tables.
-
-**Data quality checks to document:**
-
-- Duplicate records: [Add your result here.]
-- Missing values: [Add your result here.]
-- Total records: Approximately 222,796 across seven tables.
-
-I used these checks to understand the quality and completeness of the data before drawing conclusions.
-
 ## SQL Queries and Analysis
 
 I created five SQL queries to investigate home-field advantage and explore differences between teams and leagues.
@@ -90,7 +78,9 @@ This query demonstrates the use of a subquery, `JOIN`, `GROUP BY`, `AVG()`, and 
 
 **Results:**
 
-[Add the qualifying leagues and their average goals after running the updated query.]
+The Netherlands Eredivisie had the highest average goals per match among the qualifying leagues, with 3.08 goals. Poland's Ekstraklasa had the lowest, with 2.42 goals.
+
+These results show that scoring averages differed across the European leagues included in the dataset.
 
 ### Query 3: Total Matches Played in Each Country
 
