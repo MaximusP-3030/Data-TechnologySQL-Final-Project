@@ -159,5 +159,4 @@ This project helped me practice using SQL to organize, combine, filter, and anal
 My GitHub repository will contain:
 
 - `README.md` – Project description, SQL analysis, and findings.
-- `euro_soccer.sqlite` – SQLite database.
 - SQL script – Contains the five queries used for the project.
