@@ -15,7 +15,7 @@ I used SQL and SQLite to explore match results, compare home and away team perfo
 
 I downloaded the European Soccer Database from Kaggle:
 
-[European Soccer Database – Kaggle](https://www.kaggle.com/datasets/hugomathien/soccer)
+https://www.kaggle.com/datasets/hugomathien/soccer
 
 The database contains information about European soccer from the 2008/09 through 2015/16 seasons.
 
